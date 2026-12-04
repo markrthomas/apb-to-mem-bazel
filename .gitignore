@@ -28,3 +28,5 @@ uvm/*.log
 NOTES.md
 /tb/random/runs/
 /docker/last-run-metrics.json
+/metrics/_capture/
+/.railway-import/
