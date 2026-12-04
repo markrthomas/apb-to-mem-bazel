@@ -49,9 +49,7 @@ help:
 	@echo "    make clean               # bazel clean"
 	@echo ""
 	@echo "  Vars: BAZEL=$(BAZEL)  TEST=<testcase>  ARGS=<extra bazel flags>"
-	@echo "  swarm      Swarm A (verification) via Claude Code; swarm-rr = Swarm B (random regression); swarm-dry = show the command"
-	@echo "  batch      the Railway batch (docker/entrypoint.sh ci); board = swarm status; heavy T=<t> = one heavy target at a time"
-	@echo "  swarm-profile / swarm-kit-check   print .claude/swarm.env / check kit drift (shared kit: markrthomas/dv-swarm-kit)"
+	@$(MAKE) --no-print-directory help-kit
 
 # --- functional --------------------------------------------------------------
 
